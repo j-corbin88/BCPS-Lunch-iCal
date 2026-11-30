@@ -44,6 +44,13 @@ REMOVE_SPORTS = [
     "hockey",
     "swimming",
     "track",
+    "wrestling",
+]
+
+# Sports where away games should still be shown
+KEEP_AWAY_SPORTS = [
+    "soccer",
+    "lacrosse",
 ]
 
 REMOVE_NOISE_KEYWORDS = [
@@ -190,6 +197,11 @@ def should_keep_activity(title):
 
     if any(kw in t for kw in REMOVE_SPORTS):
         return False
+
+    # Remove away games unless it's soccer or lacrosse
+    if t.endswith("- away") or " - away" in t:
+        if not any(sport in t for sport in KEEP_AWAY_SPORTS):
+            return False
 
     if any(kw in t for kw in REMOVE_NOISE_KEYWORDS):
         return False
