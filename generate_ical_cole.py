@@ -40,6 +40,10 @@ REMOVE_SPORT_LEVELS = [
 REMOVE_SPORTS = [
     "water polo",
     "cross country",
+    "squash",
+    "hockey",
+    "swimming",
+    "track",
 ]
 
 REMOVE_NOISE_KEYWORDS = [
