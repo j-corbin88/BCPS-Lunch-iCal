@@ -6,23 +6,43 @@ X-WR-TIMEZONE:America/New_York
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:e3c77df8-af6d-5059-8a99-81a59588e0a6
-DTSTAMP:20261201T101926Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261123
-SUMMARY:Loyola: Pepperoni Pizza Pretzels (+4 more)
-DESCRIPTION:- Pepperoni Pizza Pretzels\n- Taco Salad\n- Pesto Tortellini\n-
-  Italian Sub Pizza\n- Build Your Own Pasta Bowl
+UID:2be00b6f-586b-5dcd-b748-a51b1f08856e
+DTSTAMP:20261207T025917Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261201
+SUMMARY:Loyola: Chicken Tenders (+4 more)
+DESCRIPTION:- Chicken Tenders\n- Pizza Tots\n- Chicken Tender and Bacon Piz
+ za\n- BBQ Rotisserie Chicken\n- Pizza Bagel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b708ec69-4230-5638-8fbe-1cd7d09524f7
-DTSTAMP:20261201T101926Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261124
-SUMMARY:Loyola: Fried Chicken Sandwich (+3 more)
-DESCRIPTION:- Fried Chicken Sandwich\n- Bang Bang Chicken Pizza\n- Mozzarel
- la Sticks with Marinara Sauce\n- BYO BBQ Bowl
+UID:7df3aa43-e047-5914-83f7-734e972e20fd
+DTSTAMP:20261207T025917Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261202
+SUMMARY:Loyola: Snack Wraps (+5 more)
+DESCRIPTION:- Snack Wraps\n- Double Cheeseburger\n- Shrimp Salad Sandwich\n
+ - Chicken Alfredo Pizza\n- Pesto Pepperoni Pizza\n- Smoked Rib Platter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:de4033f5-f471-58ab-b609-1ad458ab4c07
+DTSTAMP:20261207T025917Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261203
+SUMMARY:Loyola: Pretzel with Cheese Sauce (+3 more)
+DESCRIPTION:- Pretzel with Cheese Sauce\n- Don's Spicy Buff Wrap Station\n-
+  Pepperoni Pizza\n- Italian Cold Cut Sub
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e835bf0-54a9-5b92-a6aa-a102e3c100ab
+DTSTAMP:20261207T025917Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261204
+SUMMARY:Loyola: General Tso's Chicken (+4 more)
+DESCRIPTION:- General Tso's Chicken\n- Supreme Pizza\n- Toasted Cheese Ravi
+ oli\n- Pit Beef\n- Smoked Rib Platter
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
