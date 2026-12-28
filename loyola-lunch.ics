@@ -6,46 +6,183 @@ X-WR-TIMEZONE:America/New_York
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:e2d5b169-1247-5ac0-9944-0c59db3f4a60
-DTSTAMP:20261222T025756Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261214
-SUMMARY:Loyola: Mozzarella Sticks with Marinara Sauce (+6 more)
-DESCRIPTION:- Mozzarella Sticks with Marinara Sauce\n- Chicken Nugget Combo
- \n- Seafood Salad Sandwich\n- Pepperoni Pizza\n- Tortellini with Marinara\n
- - Build Your Own Pasta Bowl\n- Oreo Cake
+UID:29cb2d54-2e6d-5cee-b519-ff9cc7e94839
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270104
+SUMMARY:Loyola: Chicken Tenders (+4 more)
+DESCRIPTION:- Chicken Tenders\n- Hungryman Combo\n- Pepperoni Pizza\n- Mozz
+ arella Sticks with Marinara Sauce\n- BBQ Chicken Plate
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:53266274-aac3-582a-b53a-598af0d4d046
-DTSTAMP:20261222T025756Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261215
-SUMMARY:Loyola: Chicken Bites (+5 more)
-DESCRIPTION:- Chicken Bites\n- Honey-Fried Chicken Sandwich\n- Vegetable Pi
- zza\n- Chicken Florentine Pasta\n- Pit Beef\n- Oreo Cake
+UID:b63423a5-353a-5571-abca-5337ef0ef71f
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270105
+SUMMARY:Loyola: Rodeo Burger (+4 more)
+DESCRIPTION:- Rodeo Burger\n- Rodeo Veggie Burger\n- Supreme Pizza\n- Chick
+ en Alfredo Bake\n- Korean Pork Chops
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:0eb1e5ea-8bfa-504e-811c-8d97b905288e
-DTSTAMP:20261222T025756Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261216
-SUMMARY:Loyola: Grilled Cheese - Snack (+6 more)
-DESCRIPTION:- Grilled Cheese - Snack\n- Double Cheeseburger\n- Sausage Pizz
- a\n- Pasta Primavera\n- Smoked Pork Plate\n- Macaroni and Cheese Side\n- Or
- eo Cake
+UID:33bb6bb1-5ff2-5eb1-9ca0-38a900a5c6db
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270106
+SUMMARY:Loyola: Popcorn Chicken Bowl (+4 more)
+DESCRIPTION:- Popcorn Chicken Bowl\n- Pepperoni and Jalapeño Pizza\n- Garl
+ ic Knot\n- Smoked Brisket Plate\n- Macaroni and Cheese Side
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:513425d9-9ffa-5398-b962-0055f42e5bff
-DTSTAMP:20261222T025756Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261217
-SUMMARY:Loyola: Don's Spicy Buff Wrap Station (+5 more)
-DESCRIPTION:- Don's Spicy Buff Wrap Station\n- Meat Lover's Pizza\n- Chicke
- n Parm Sub\n- Sweet & Spicy Smoked Chicken Thighs\n- Smoked Brisket Plate\n
- - Oreo Cake
+UID:1be4be50-7752-5042-b758-233965a566ac
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270107
+SUMMARY:Loyola: Don's Spicy Buff Wrap Station (+3 more)
+DESCRIPTION:- Don's Spicy Buff Wrap Station\n- Margherita Pizza\n- Italian 
+ Sausage Sub\n- Meatloaf Platter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29db48a4-124c-57d4-b8e8-46270b1e8aff
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270108
+SUMMARY:Loyola: Cheese Quesadillas (+3 more)
+DESCRIPTION:- Cheese Quesadillas\n- White Pizza\n- Cheese Ravioli with Mari
+ nara\n- Shrimp and Grits Bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29cb2d54-2e6d-5cee-b519-ff9cc7e94839
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270104
+SUMMARY:Loyola: Chicken Tenders (+4 more)
+DESCRIPTION:- Chicken Tenders\n- Hungryman Combo\n- Pepperoni Pizza\n- Mozz
+ arella Sticks with Marinara Sauce\n- BBQ Chicken Plate
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b63423a5-353a-5571-abca-5337ef0ef71f
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270105
+SUMMARY:Loyola: Rodeo Burger (+4 more)
+DESCRIPTION:- Rodeo Burger\n- Rodeo Veggie Burger\n- Supreme Pizza\n- Chick
+ en Alfredo Bake\n- Korean Pork Chops
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33bb6bb1-5ff2-5eb1-9ca0-38a900a5c6db
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270106
+SUMMARY:Loyola: Popcorn Chicken Bowl (+4 more)
+DESCRIPTION:- Popcorn Chicken Bowl\n- Pepperoni and Jalapeño Pizza\n- Garl
+ ic Knot\n- Smoked Brisket Plate\n- Macaroni and Cheese Side
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1be4be50-7752-5042-b758-233965a566ac
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270107
+SUMMARY:Loyola: Don's Spicy Buff Wrap Station (+3 more)
+DESCRIPTION:- Don's Spicy Buff Wrap Station\n- Margherita Pizza\n- Italian 
+ Sausage Sub\n- Meatloaf Platter
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29db48a4-124c-57d4-b8e8-46270b1e8aff
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270108
+SUMMARY:Loyola: Cheese Quesadillas (+3 more)
+DESCRIPTION:- Cheese Quesadillas\n- White Pizza\n- Cheese Ravioli with Mari
+ nara\n- Shrimp and Grits Bar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c397413c-16b2-5e01-af13-61d7f8662a52
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270111
+SUMMARY:Loyola: Chicken Nugget Combo (+2 more)
+DESCRIPTION:- Chicken Nugget Combo\n- Buffalo Chicken and Blue Cheese Pizza
+ \n- Baked Ziti
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe044ee6-98cf-5de8-bb3e-7399311d8577
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270112
+SUMMARY:Loyola: Orange Chicken (+2 more)
+DESCRIPTION:- Orange Chicken\n- Cinnamon Sugar Pizza\n- Philly Cheesesteak 
+ Pizza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70258a97-ffe0-5237-be1b-e63005a92901
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270113
+SUMMARY:Loyola: Fried Chicken Sandwich (+2 more)
+DESCRIPTION:- Fried Chicken Sandwich\n- Barbecue Chicken Flatbread\n- Chees
+ eburger Pizza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae537378-624c-59b7-a40f-6d0c84470c3e
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270114
+SUMMARY:Loyola: Don's Spicy Buff Wrap Station (+2 more)
+DESCRIPTION:- Don's Spicy Buff Wrap Station\n- Roman Style Cheese Pizza\n- 
+ Meatball Sub - Mangia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c397413c-16b2-5e01-af13-61d7f8662a52
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270111
+SUMMARY:Loyola: Chicken Nugget Combo (+2 more)
+DESCRIPTION:- Chicken Nugget Combo\n- Buffalo Chicken and Blue Cheese Pizza
+ \n- Baked Ziti
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe044ee6-98cf-5de8-bb3e-7399311d8577
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270112
+SUMMARY:Loyola: Orange Chicken (+2 more)
+DESCRIPTION:- Orange Chicken\n- Cinnamon Sugar Pizza\n- Philly Cheesesteak 
+ Pizza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70258a97-ffe0-5237-be1b-e63005a92901
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270113
+SUMMARY:Loyola: Fried Chicken Sandwich (+2 more)
+DESCRIPTION:- Fried Chicken Sandwich\n- Barbecue Chicken Flatbread\n- Chees
+ eburger Pizza
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ae537378-624c-59b7-a40f-6d0c84470c3e
+DTSTAMP:20261228T215403Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270114
+SUMMARY:Loyola: Don's Spicy Buff Wrap Station (+2 more)
+DESCRIPTION:- Don's Spicy Buff Wrap Station\n- Roman Style Cheese Pizza\n- 
+ Meatball Sub - Mangia
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
